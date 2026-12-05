@@ -1,3 +1,5 @@
+LIVE DEMO - https://diabetes-prediction-system-mocha.vercel.app/
+
 # 🩺 Diabetes Prediction System
 
 An AI-powered Diabetes Prediction Web Application built using Machine Learning and Flask. The system predicts whether a patient is likely to have diabetes based on medical parameters such as Glucose, BMI, Age, Insulin levels, and other health indicators.
